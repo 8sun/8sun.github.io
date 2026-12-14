@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,23 +18,29 @@
     <meta name="twitter:description" content="New York City. День четвертый. Манхэттен">
     <meta name="twitter:image" content="https://8sun.github.io/assets/img/no-image.png">
     <link rel="stylesheet" href="./assets/css/styles.css">
+    <meta name="theme-color" content="#0e161d">
+    <link rel="icon" href="./assets/img/mark.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top-banner">
-    <p><a href="https://github.com/8sun/static-site-gen">[Powered by 8sun]</a></p>
-</header>
-<header class="main-header page-header">
-    <div class="logo">
-        <h1>Манхэттен</h1>
-        <p>New York City. День четвертый. Манхэттен</p>
+<header class="masthead">
+    <a class="brand" href="./index.html">
+        <img src="./assets/img/mark.svg" width="64" height="56" alt="">
+        Бодхисаттва в сети
+    </a>
+    <nav aria-label="Разделы"><a class="meny_item" href="index.html">Дом</a><a class="meny_item" href="dev.html">Dev</a><a class="meny_item" href="view.html">Взгляд</a><a class="meny_item" href="poetry.html">Поэзия</a><a class="meny_item" href="stories.html">Проза</a></nav>
+    <div class="info">
+        <a href="./about.html">Об авторе</a>
+        <a href="./contact.html">Написать мне</a>
     </div>
-    <nav>
-        <a class="meny_item" href="index.html">Дом</a><a class="meny_item" href="dev.html">Dev</a><a class="meny_item" href="view.html">Взгляд</a><a class="meny_item" href="poetry.html">Поэзия</a><a class="meny_item" href="stories.html">Проза</a>
-    </nav>
 </header>
-<main>
-    <section class="intro">
-        <h2>Манхэттен</h2>
+<main class="reading">
+    <article>
+        <header>
+            <time datetime="2026-02-08">2026-02-08</time> · <a href="view.html" class="category-link">Взгляд</a>
+            <h1>Манхэттен</h1>
+            <p>New York City. День четвертый. Манхэттен</p>
+        </header>
+        <div class="prose"><h2>Манхэттен</h2>
 <p>К четвертому дню эмоции несколько утихают. Теперь можно неторопливо, без паники и суеты, с открытым сердцем и изрядно
 похудевшим кошельком выйти на спонтанный променад. Время безоговорочно насладиться пешим круизом. Правда, многое зависит
 от того, сколько удастся поспать накануне.</p>
@@ -60,15 +66,13 @@
 <p>Город невозможно описать, даже если посвятить ему сотню томов: его сущность всегда ускользает. Но если уж берешься его
 понять, делать это следует дерзко — с открытым сердцем и ясным взором. И да, ничего не выйдет. Но, как говорят даосы,
 путь к цели порой важнее самой цели.</p>
-
-        <p class="footer-note">Разделы: <a href="view.html" class="category-link">Взгляд</a></p>
-        <p class="footer-note">2026-02-08</p>
-        <div class="buttons">
-            <a href="./contact.html" class="button primary">Написать мне</a>
-            <a href="./about.html" class="button secondary">Об авторе</a>
-        </div>
-    </section>
+</div>
+    </article>
 </main>
+<footer>
+    <a href="./index.html">Бодхисаттва в сети</a>
+    <a href="https://github.com/8sun/static-site-gen">Powered by 8sun</a>
+</footer>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Манхэттен","description":"New York City. День четвертый. Манхэттен","datePublished":"2026-02-08","mainEntityOfPage":"https://8sun.github.io/ny_day4.html","author":{"@type":"Person","name":"Бодхисаттва в сети"}}</script>
 <script src="./assets/js/highlight-category.js"></script>
 </body>
