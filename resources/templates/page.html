@@ -6,29 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{title}}</title>
     <link rel="stylesheet" href="{{path}}/assets/css/styles.css">
+    <meta name="theme-color" content="#0e161d">
+    <link rel="icon" href="{{path}}/assets/img/mark.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top-banner">
-    <p><a href="https://github.com/8sun/static-site-gen">[Powered by 8sun]</a></p>
-</header>
-<header class="main-header page-header">
-    <div class="logo">
-        <h1>{{page_title}}</h1>
-        <p>{{page_description}}</p>
+<header class="masthead">
+    <a class="brand" href="{{path}}/index.html">
+        <img src="{{path}}/assets/img/mark.svg" width="64" height="56" alt="">
+        Бодхисаттва в сети
+    </a>
+    <nav aria-label="Разделы">{{menu}}</nav>
+    <div class="info">
+        <a href="{{path}}/about.html">Об авторе</a>
+        <a href="{{path}}/contact.html">Написать мне</a>
     </div>
-    <nav>
-        {{menu}}
-    </nav>
 </header>
-<main>
-    <section class="intro">
-        {{content}}
-        <div class="buttons">
-            <a href="{{path}}/contact.html" class="button primary">Написать мне</a>
-            <a href="{{path}}/about.html" class="button secondary">Об авторе</a>
-        </div>
-    </section>
-</main>
+<main class="reading prose">{{content}}</main>
+<footer>
+    <a href="{{path}}/index.html">Бодхисаттва в сети</a>
+    <a href="https://github.com/8sun/static-site-gen">Powered by 8sun</a>
+</footer>
 <script src="{{path}}/assets/js/highlight-category.js"></script>
 </body>
 </html>
